@@ -89,6 +89,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 @media(min-height:760px){.sky{height:196px}}
 .sky svg{display:block;width:100%;height:100%}
 .sky .bb,.sky .far{transition:transform .45s cubic-bezier(.3,.8,.4,1)}
+.sky .me [class^=p-]{display:none}.sky .me image.p-up,.sky .me[data-p=miss] .p-miss,.sky .me[data-p=joy] .p-joy{display:block}.sky .me[data-p=miss] .p-up,.sky .me[data-p=joy] .p-up{display:none}
 .sky .me{transform-box:fill-box;transform-origin:50% 60%}
 .sky .me.up{animation:up .5s ease-out}.sky .me.no{animation:no .4s}
 @keyframes up{0%{transform:translateY(8px) scale(1.06,.92)}40%{transform:translateY(-14px) scale(.96,1.05)}100%{transform:none}}
@@ -119,8 +120,8 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 
 <style>
 #zoo,#jg{background:var(--mist);box-shadow:0 0 0 50vmax var(--mist)}
-.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.fg div{word-break:keep-all;background:var(--sky);border-radius:20px;padding:8px 4px;text-align:center;font-size:.8125rem;font-weight:700;line-height:1.35}
-.fg svg{width:88px;height:96px;display:block;margin:auto}.fg .un2{background:var(--base);color:var(--sub);font-weight:500}.fg .un2 svg{opacity:.28;filter:brightness(0)}
+.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.fg div{word-break:keep-all;background:var(--bg);border-radius:20px;padding:8px 4px;text-align:center;font-size:.8125rem;font-weight:700;line-height:1.35}
+.fg svg{width:100%;height:auto;aspect-ratio:300/224;display:block;margin:0 auto 4px}.fg .un2{background:var(--base);color:var(--sub);font-weight:500}.fg .un2 svg{opacity:.28;filter:brightness(0)}
 #set .card{margin-bottom:10px}#set h2{font-size:1rem}#set label.r{display:grid;grid-template-columns:56px 1fr;align-items:center;margin-top:8px;font-weight:700;font-size:.875rem}
 .jh h2{font-size:1.375rem;line-height:1.45;margin:4px 0 14px}.jh ul{margin:6px 0 0;padding-left:1.2em;line-height:1.9}#jg .btn{margin-top:12px}
 .chips{display:flex;gap:6px;overflow-x:auto;margin:0 -16px 12px;padding:0 16px}.chips button{flex:none;min-height:44px;padding:0 14px;border-radius:99px;background:var(--white);font-size:.875rem;font-weight:700}.chips .on{background:var(--yellow)}
