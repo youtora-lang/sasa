@@ -1,0 +1,133 @@
+@eigo|アルファベット|英語の文を書くルール|大文字と小文字、記号を正しく使う。
+h まぎらわしい小文字
+tb 大文字|小文字 // B と D|[[b]] と [[d]] // P と Q|[[p]] と [[q]] // G と J|[[g]] と [[j]]
+h 文のルール
+p 1. 文の始めは[[大文字]]
+p 2. 単語の間を[[空ける]]
+p 3. ふつうの文の終わりは[[ピリオド]] .
+p 4. 質問の文の終わりは [[?]]
+h お手本
+p I like pandas.
+p Do you like pandas?
+pt [[I]]（わたし）は、文の途中でも大文字。
+one bとdをまちがえないようにしたい。/I はいつも大文字だと覚えた。/自分の名前を英語で書きたい。
+@eigo|This is me|わたしをしょうかいする英語|自己しょうかいの言い方を覚える。
+h 使う文
+tb 言いたいこと|英語 // 名前|I'm Yuki. // 出身|I'm [[from]] Japan. // 好きなもの|I [[like]] pandas. // 得意なこと|I'm [[good at]] cooking. // 宝物|My [[treasure]] is this bag.
+h 質問と答え
+p When is your birthday?
+p ― My birthday is [[May 3rd]].
+h 月の名前
+p 1月 January　3月 [[March]]　5月 [[May]]
+wn 3月は March、5月は May。
+one treasure が宝物だと覚えた。/good at で得意なことを言ってみたい。/誕生日を英語で言えるようになった。
+@eigo|My Daily Schedule|わたしの一日を英語で|時こくと、回数の言葉を使う。
+h 回数を表す言葉
+st always|[[いつも]] // usually|[[ふだん、たいてい]] // sometimes|[[時々]] // never|[[決して〜ない]]
+h 一日の動き
+tb 英語|意味 // get up|[[起きる]] // have breakfast|朝食を食べる // do my homework|[[宿題をする]] // go to bed|[[寝る]]
+h 文にする
+p I usually get up [[at]] six thirty.
+p I [[never]] wash the dishes.
+pt 時こくの前には [[at]]。
+wn 13は thirteen、30は [[thirty]]。
+one 自分の一日を英語で言ってみたい。/never の意味を覚えた。/thirteen と thirty を聞き分けたい。
+@eigo|My Weekend|週末にしたことを話す|過去の言い方を覚える。
+h 形が変わる言葉
+tb 今|過去 // go（行く）|[[went]] // eat（食べる）|[[ate]] // see（見る）|[[saw]] // enjoy（楽しむ）|[[enjoyed]] // is|[[was]]
+h 話してみる
+p A : How [[was]] your weekend?
+p B : It was great. I [[went to]] the zoo.
+p 　 I [[saw]] a panda. It was cute.
+h 感想の言葉
+p great [[すばらしい]]　fun [[楽しいこと]]
+p exciting [[わくわくする]]　delicious [[おいしい]]
+one went と ate を覚えた。/週末のことを3文で言ってみたい。/感想は It was で言えるとわかった。
+@eigo|Check Your Steps 1|わたしのニュースを発表する|発表の始めと終わりの言葉を使う。
+h 発表の形
+fl 始め|[[Hello, everyone.]] // 行った所|I went to an aquarium with my sister. // したこと|We watched a dolphin show. // 感想|It was [[exciting]]. // 終わり|[[Thank you]] for listening.
+h 場所の言葉
+st aquarium|[[水族館]] // zoo|[[動物園]] // museum|[[美術館、博物館]]
+pt 母音で始まる言葉の前は a ではなく [[an]]。
+one 発表の始めと終わりを覚えた。/an を使う言葉を集めたい。/水族館を英語で言えるようになった。
+@eigo|see the world|行きたい国をすすめる|国の名前と、できることの言い方。
+h 国の名前
+tb 英語|国 // Italy|[[イタリア]] // Egypt|[[エジプト]] // Germany|[[ドイツ]] // India|[[インド]] // Australia|[[オーストラリア]]
+h 会話
+p A : [[Where]] do you want to go?
+p B : I [[want to go]] to China.
+p A : Why?
+p B : I want to see pandas.
+h すすめる言い方
+p You [[can]] eat pizza. It's delicious.
+pt want to は「[[〜したい]]」、can は「[[〜できる]]」。
+one Germany がドイツだと覚えた。/行きたい国を英語で言ってみたい。/want to の使い方がわかった。
+@eigo|Where is it from|これは、どこから来たの？|産地と地域の言い方を覚える。
+h 会話
+p A : [[Where]] is it from?
+p B : It's [[from]] New Zealand.
+p 　 New Zealand is [[in]] Oceania.
+h 地域の名前
+st Asia|[[アジア]]　日本、中国 // Africa|[[アフリカ]]　エジプト // Europe|[[ヨーロッパ]]　フランス // South America|[[南アメリカ]]　ブラジル
+h 食べ物
+tb 英語|意味 // beef|[[牛肉]] // pork|[[ぶた肉]] // chicken|とり肉 // onion|[[たまねぎ]] // cucumber|[[きゅうり]]
+one 冷蔵庫の食べ物の産地を英語で言いたい。/beef と pork を覚えた。/地域の名前を地図で確かめたい。
+@eigo|Save the animals|動物を守るためにできること|すみかと、問題の言い方を覚える。
+h どこにすんでいる？
+p Where do pandas [[live]]?
+p ― Pandas live in [[forests]].
+tb 動物|すみか // polar bear（[[ホッキョクグマ]]）|on the ice // sea turtle（[[ウミガメ]]）|in the sea // lion|in the savanna
+h 問題とできること
+fl 問題|Plastic is a big [[problem]]. // できること|We can use [[eco-friendly]] bags. // よびかけ|Let's [[save]] the sea turtles.
+mm What do pandas eat? ― They eat [[bamboo]].
+one パンダが竹を食べることを英語で言えた。/save が守るという意味だとわかった。/できることを一つやってみたい。
+@eigo|Check Your Steps 2|地球のためにできること|環境の言葉を使って伝える。
+h 問題の言葉
+st global warming|[[地球温暖化]] // forest loss|[[森林が失われること]] // plastic|プラスチック
+h できること
+tb 英語|意味 // save water|[[水を節約する]] // turn off the light|[[明かりを消す]] // plant trees|[[木を植える]] // recycle cans|[[かんをリサイクルする]]
+h 発表してみる
+p Hello, everyone.
+p Global warming is a big [[problem]].
+p We can [[walk]] to school.
+p Thank you for listening.
+pt turn off は消す、[[turn on]] はつける。
+one 明かりを消すを英語で言えるようになった。/できることを一つ選んで続けたい。/can の2つの意味がおもしろい。
+@eigo|My Best Memory|小学校のいちばんの思い出|学校行事と、思い出の言い方。
+h 学校行事
+tb 英語|行事 // school trip|[[修学旅行]] // sports day|[[運動会]] // music festival|[[音楽会]] // graduation ceremony|[[卒業式]]
+h 思い出を話す
+p A : What's your best [[memory]]?
+p B : My best memory is our [[school trip]].
+p 　 We [[went]] to Todaiji Temple.
+p 　 We [[saw]] deer.
+p 　 It was old and great.
+pt temple は[[寺]]、shrine は[[神社]]。
+p 別れるとき　Nice [[talking]] to you.
+one 自分の思い出を英語で言ってみたい。/行事の名前を4つ覚えた。/temple と shrine を区別できた。
+@eigo|My Future|なりたいものを英語で|夢と部活動の言い方を覚える。
+h 仕事の名前
+tb 英語|仕事 // vet|[[じゅう医]] // nurse|[[看護師]] // baker|[[パン職人]] // astronaut|[[宇宙飛行士]]
+h 会話
+p A : What do you want to [[be]]?
+p B : I want to be a vet.
+p A : [[Why]]?
+p B : I like animals. I want to help pandas.
+h 中学校のこと
+p What club do you want to [[join]]?
+p ― I want to join the tennis team.
+wn be をわすれると「先生が[[ほしい]]」になる。
+one want to be を正しく使いたい。/中学校で入りたい部活を英語で言えた。/Good luck! を友達に言いたい。
+@eigo|Check Your Steps 3|英語でお別れのあいさつ|6年間の英語を使ってスピーチする。
+h スピーチの見本
+p Hello, everyone.
+p My best memory is our [[sports day]].
+p I'm [[good at]] singing.
+p I want to join the music club.
+p I want to be a teacher in the [[future]].
+p Thank you, everyone. See you [[again]].
+h 答え方のきまり
+st Do you 〜?|Yes, I [[do]]. // Can you 〜?|Yes, I [[can]]. // Are you 〜?|Yes, I [[am]].
+h お祝いの言葉
+p Congratulations! [[おめでとう！]]
+one スピーチを声に出して練習したい。/答え方のきまりがわかった。/in the future を使ってみたい。
