@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sasa</title>
-<meta name="claude:search" content="小学6年生向けの学習ゲーム。1分間で4択に答えると、パンダが竹をのぼっていく。1日1回あそぶと竹が育ち、7回で新しいパンダの仲間が来る。国語、算数、英語、理科、社会と、自学ノートの見本つき。明るい黄色と空色の画面。">
+<meta name="claude:search" content="小学6年生向けの学習ゲーム。1分間で4択に答えると、パンダが竹をのぼっていく。1日1回あそぶと竹が育ち、7回で新しいパンダの仲間が来る。国語、算数、英語、理科、社会と、自学ノートの見本つき。生成り色と空色のすっきりした画面。">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#FDE792">
+<meta name="theme-color" content="#F7F0D6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="sasa">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Poppins:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* 色はすべてここで持つ。CAが選んだ画像2枚から実測した明るい色。1つの面には1色、文字は濃い茶と黒だけ、絵文字は使わない */
+/* 色はすべてここで持つ。CAが選んだ画像から実測した色だけを使う（混ぜたり薄めたりしない）。1つの面には1色、文字は濃い茶と黒だけ、絵文字は使わない */
 :root{color-scheme:light;
---bg:#FDE792;--white:#FFF;--base:#F6EFD4;--yellow:#EFCD25;--red:#D94217;--sky:#6BC5E4;--teal:#319F91;--ng:#F8D489;--text:#1C120B;--sub:#5E3318;
+--bg:#F7F0D6;--white:#FFF;--base:#F7F0D6;--yellow:#FFCC01;--red:#D42C2E;--sky:#83CDF5;--teal:#AECE6D;--green:#C8E69C;--mist:#DFECD0;--deep:#AECE6D;--ng:#CEC7B7;--text:#141514;--sub:#5A669A;
 --font:'Poppins','Zen Maru Gothic','Hiragino Maru Gothic ProN','Hiragino Sans',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;background:var(--bg);color:var(--text);font:500 16px/1.5 var(--font);overflow:hidden}
@@ -46,9 +46,10 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 
 <style>
 #home .scroll{display:flex;flex-direction:column;gap:10px;padding-bottom:12px}
-.hero{background:var(--sky);border-radius:30px;padding:0 16px 16px;text-align:center;overflow:hidden;flex:none}
+.hero{background:var(--white);border-radius:30px;padding:0 16px 16px;text-align:center;overflow:hidden;flex:none}
 .hero .stage{margin:0 -16px 10px}
-.hero .stage svg{display:block;width:100%;height:clamp(120px,calc(100dvh - 676px),300px)}
+.hero .stage>svg,.new>svg{background:var(--sky)}.hero .stage svg{display:block;width:100%;height:clamp(120px,calc(100dvh - 676px),300px)}
+.bob>svg{animation:bob 2.4s ease-in-out infinite;transform-origin:50% 100%}@keyframes bob{50%{transform:rotate(2deg) translateY(-1.5px)}}
 .hero .sub{color:var(--text)}.hero h2{font-size:1.1875rem;line-height:1.4}
 .hero .btn{min-height:60px;font-size:1.25rem;margin-top:8px}.hero.done .btn{min-height:52px;font-size:1rem}
 .seg{display:flex;gap:4px;background:var(--white);border-radius:99px;padding:4px;flex:none}.seg[hidden]{display:none}
@@ -60,8 +61,8 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 .days i{width:24px;height:24px;border-radius:50%;border:2px dashed var(--teal)}
 .days .y i{background:var(--teal);border-style:solid}.days .t{font-weight:700;color:var(--text)}.days .t i{border-style:solid}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.tile{background:var(--white);border-radius:20px;min-height:52px;font-weight:700}.tile:disabled{background:var(--base);cursor:default;opacity:1;color:var(--sub);font-weight:500}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--green);border-radius:20px;min-height:52px;font-weight:700}.tile:disabled{background:var(--base);cursor:default;opacity:1;color:var(--sub);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two .btn{background:var(--green)}
 .cap{display:flex;justify-content:space-between;align-items:baseline;padding:2px 6px 0;font-size:.875rem;font-weight:700}.cap .sub{font-weight:500}
 .fr{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:6px 14px;min-height:56px;flex:none}
 .fr b{font-size:.875rem;flex:none}.fr .mini{display:flex;flex:1;overflow:hidden;gap:3px}.fr .mini svg{width:40px;height:40px;flex:none;background:var(--sky);border-radius:50%}
@@ -110,13 +111,14 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 <style>
 #res .scroll{display:flex;flex-direction:column;gap:12px;padding-top:20px;text-align:center}
 .big{font-size:3.5rem;font-weight:700;line-height:1.1}
-.new{background:var(--sky);padding-top:0;overflow:hidden}.new .sub{color:var(--text)}.new>svg{display:block;width:calc(100% + 32px);margin:0 -16px 10px;height:190px}
+.new{background:var(--white);padding-top:0;overflow:hidden}.new .sub{color:var(--text)}.new>svg{display:block;width:calc(100% + 32px);margin:0 -16px 10px;height:190px}
 .rm{text-align:left}.rm h3{font-size:1rem}
 .fld{min-height:48px;border-radius:16px;border:2px solid var(--bg);background:var(--base);padding:0 12px;width:100%;font-size:16px}
 </style>
 <section id="res" class="scr"><div class="scroll" id="resb"></div></section>
 
 <style>
+#zoo,#jg{background:var(--mist);box-shadow:0 0 0 50vmax var(--mist)}
 .fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.fg div{word-break:keep-all;background:var(--sky);border-radius:20px;padding:8px 4px;text-align:center;font-size:.8125rem;font-weight:700;line-height:1.35}
 .fg svg{width:88px;height:96px;display:block;margin:auto}.fg .un2{background:var(--base);color:var(--sub);font-weight:500}.fg .un2 svg{opacity:.28;filter:brightness(0)}
 #set .card{margin-bottom:10px}#set h2{font-size:1rem}#set label.r{display:grid;grid-template-columns:56px 1fr;align-items:center;margin-top:8px;font-weight:700;font-size:.875rem}
@@ -126,7 +128,7 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;ba
 .note{background:repeating-linear-gradient(var(--white) 0 31px,var(--sky) 31px 32px);border-radius:14px;padding:0 14px 32px;font:600 .9375rem/32px 'Klee One',var(--font);overflow:hidden;margin-top:12px}
 .note p{padding-left:.2em;text-wrap:pretty;overflow-wrap:anywhere}.nhd{display:flex;justify-content:space-between;font-size:.875rem}
 .note h2{font:700 1.1875rem/32px var(--font)}.note h2 span{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
-.note h3{font:700 1rem/32px var(--font);display:flex;gap:8px;margin-top:32px}.note h3 i{flex:none;width:24px;height:24px;margin-top:4px;border-radius:50%;background:var(--teal);font:700 .875rem/24px var(--font);text-align:center}
+.note h3{font:700 1rem/32px var(--font);display:flex;gap:8px;margin-top:32px}.note h3 i{flex:none;width:24px;height:24px;margin-top:4px;border-radius:50%;background:var(--deep);font:700 .875rem/24px var(--font);text-align:center}
 .nst+h3,.nbox+h3,.ntb+h3,.nvs+h3,.nfl+h3,.nfig+h3{margin-top:0!important}
 .note mark{background:var(--yellow);color:transparent;padding:1px 4px;border-radius:4px;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}.note mark.on{background:var(--bg);color:inherit;user-select:auto;-webkit-user-select:auto}.note .jex:not(.on){visibility:hidden}
 .note svg:not(.ic){display:block;width:100%;height:auto;background:var(--white)}.note .ic{width:20px;height:20px;flex:none}

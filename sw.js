@@ -1,5 +1,5 @@
 // 問題や画面を変えたら番号を1つ上げる。上げないと端末に反映されない
-const CACHE='sasa-v2';
+const CACHE='sasa-v8';
 const ASSETS=['./','./index.html','./app.js','./panda.js','./figs.js','./notes.js','./jigaku.js','./questions.js','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})))));self.skipWaiting()});
 // キャッシュは同じ github.io の別アプリと共用の置き場なので、sasa- だけを消す
