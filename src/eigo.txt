@@ -1,7 +1,7 @@
 # 4 アルファベットと文の書き方
 英語の文の最初の文字は、どう書く？|大文字で書く|小文字で書く|必ずIで書く|数字で書く|I like dogs. のように、文の始めは大文字。
 ふつうの文の終わりにつける印は？|. （ピリオド）|? （クエスチョンマーク）|, （コンマ）|! （エクスクラメーションマーク）|質問の文の終わりには ? をつける。
-「わたしは」の I は、文の途中ではどう書く？|いつも大文字|小文字|どちらでもよい|文の途中では使わない|I は、どこにあっても大文字で書く。
+「わたしは」の I は、文の中ではどう書く？|いつも大文字|小文字|どちらでもよい|文の中では使わない|I は、どこにあっても大文字で書く。
 大文字 G の小文字は？|g|q|j|p|q は Q の小文字。形が似ているので注意。
 大文字 D の小文字は？|d|b|p|q|b は B の小文字。
 大文字 L の小文字は？|l|i|t|j|1本のまっすぐな線で書く。
@@ -11,7 +11,7 @@
 # 4 Unit 1 This is me!
 「わたしはバドミントンが好きです」は？|I like badminton.|I am badminton.|I play like badminton.|I have badminton.|好きなものは I like 〜. で言う。
 「わたしの宝物はこのバッグです」は？|My treasure is this bag.|My bag is treasure this.|I treasure is this bag.|This is my like bag.|treasure は「宝物」。
-「それは母からもらったものです」は？|It's from my mother.|It's to my mother.|It's my mother.|I'm from my mother.|from は「〜から」。出身も贈り主も表せる。
+「それは母からもらったものです」は？|It's from my mother.|It's to my mother.|It's my mother.|I'm from my mother.|from は「〜から」。出身もくれた人も表せる。
 I'm from Canada. の意味は？|わたしはカナダの出身です|わたしはカナダに行きたいです|わたしはカナダが好きです|わたしはカナダに行きました|be from 〜 で「〜の出身」。
 Any questions? の意味は？|何か質問はありますか？|好きなものは何ですか？|お元気ですか？|どこに住んでいますか？|発表の終わりなどに使う。
 When is your birthday? への答えは？|It's May 3rd.|I'm twelve.|I like cakes.|It's Sunday.|when は「いつ」。誕生日は月と日で答える。
@@ -22,16 +22,16 @@ How do you spell your name? は何を聞いている？|名前のつづり|名�
 March は何月？|3月|5月|4月|9月|May は5月。どちらも M で始まる。
 Nice to meet you. を使うのは？|初めて会ったとき|別れるとき|あやまるとき|食事の前|「はじめまして」。
 # 5 Unit 2 My Daily Schedule
-What time do you usually get up? の意味は？|あなたはふだん何時に起きますか？|あなたはふだん何時に寝ますか？|今、何時ですか？|あなたは何曜日が好きですか？|get up は「起きる」。
-「わたしはふだん9時に寝ます」は？|I usually go to bed at nine.|I usually get up at nine.|I never go to bed at nine.|I go to bed on nine.|時こくの前には at を使う。
+What time do you usually get up? の意味は？|あなたはふだん何時に起きますか？|あなたはふだん何時にねますか？|今、何時ですか？|あなたは何曜日が好きですか？|get up は「起きる」。
+「わたしはふだん9時にねます」は？|I usually go to bed at nine.|I usually get up at nine.|I never go to bed at nine.|I go to bed on nine.|時こくの前には at を使う。
 usually の意味は？|ふだん、たいてい|いつも|時々|決して〜ない|always は「いつも」、sometimes は「時々」。
 always の意味は？|いつも|時々|たいてい|決して〜ない|回数がいちばん多いことを表す。
 sometimes の意味は？|時々|いつも|決して〜ない|たいてい|usually より回数が少ない。
 never の意味は？|決して〜ない|いつも|時々|ふだん|I never 〜. で「わたしは決して〜しません」。
 wash the dishes の意味は？|皿を洗う|手を洗う|ごみを出す|皿を買う|dish は「皿」。
 take out the garbage の意味は？|ごみを出す|皿を洗う|犬の散歩をする|荷物を持つ|garbage は「ごみ」。
-clean my room の意味は？|部屋をそうじする|部屋を出る|部屋をかりる|部屋で寝る|clean は「そうじする、きれいにする」。
-walk the dog の意味は？|犬の散歩をする|犬を洗う|犬をかう|犬と寝る|walk は「歩かせる」という意味でも使う。
+clean my room の意味は？|部屋をそうじする|部屋を出る|部屋をかりる|部屋でねる|clean は「そうじする、きれいにする」。
+walk the dog の意味は？|犬の散歩をする|犬を洗う|犬をかう|犬とねる|walk は「歩かせる」という意味でも使う。
 do my homework の意味は？|宿題をする|家をそうじする|家に帰る|仕事に行く|homework は「宿題」。
 「7時30分」は英語で？|seven thirty|seven thirteen|thirty seven|seventeen thirty|thirteen は13、thirty は30。
 have breakfast の意味は？|朝食を食べる|昼食を食べる|夕食を作る|早く起きる|lunch は昼食、dinner は夕食。
@@ -58,7 +58,7 @@ We had a nice weekend. の意味は？|わたしたちは楽しい週末を過�
 発表の終わりに言う言葉は？|Thank you for listening.|Nice to meet you, too.|Let's start the game.|How much is it?|「聞いてくれてありがとう」。
 an apple のように an を使うのは、どんな音で始まる語の前？|アイウエオに近い音|カキクケコに近い音|サシスセソに近い音|どんな音でもよい|an aquarium、an egg など。
 Me, too. の意味は？|わたしも|あなたは？|ちがいます|もう一度|相手と同じだと伝えるときに言う。
-summer vacation の意味は？|夏休み|冬休み|春休み|週末|vacation は「休み、休暇」。
+summer vacation の意味は？|夏休み|冬休み|春休み|週末|vacation は「休み、長い休み」。
 # 9 Unit 4 Let's see the world.
 Where do you want to go? の意味は？|どこへ行きたいですか？|いつ行きたいですか？|何を食べたいですか？|どこから来ましたか？|want to go で「行きたい」。
 「わたしはイタリアへ行きたいです」は？|I want to go to Italy.|I went to Italy.|I go to Italy.|I'm from Italy.|want to 〜 で「〜したい」。
@@ -125,7 +125,7 @@ entrance ceremony の意味は？|入学式|卒業式|結婚式|終業式|entran
 「わたしたちは歌を歌いました」は？|We sang songs.|We sing songs.|We song sang.|We like songs.|sang は sing の過去の形。
 「わたしたちは鹿を見ました」は？|We saw deer.|We see deer.|We ate deer.|We were deer.|saw は see の過去の形。
 「それは古くてすばらしかったです」は？|It was old and great.|It is old and great.|I was old and great.|It old was great.|and で、2つの言葉をつなぐ。
-swimming meet の意味は？|水泳大会|水泳の先生|プールの掃除|海水浴|meet には「競技会」という意味がある。
+swimming meet の意味は？|水泳大会|水泳の先生|プールのそうじ|海水浴|meet には「競技会」という意味がある。
 volunteer day の意味は？|ボランティアの日|旅行の日|休みの日|買い物の日|clean the park などの活動をする。
 Nice talking to you. を使うのは？|話し終わって別れるとき|初めて話しかけるとき|食事の前|おわびするとき|「お話しできてよかったです」。
 fun の意味は？|楽しいこと|太陽|走ること|おかしな顔|It was fun. で「楽しかったです」。
