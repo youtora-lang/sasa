@@ -111,7 +111,8 @@ function pick(b,c){
   if(ok){
     G.ok++;G.cmb++;G.m+=10+Math.min(G.cmb-1,5)*2;hud();try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
     if(G.jump){sk.querySelector('.bb').style.transform=`translateY(${G.ok*STEP}px)`;sk.querySelector('.far').style.transform=`translateY(${G.ok*20}px)`;
-      cb.hidden=G.cmb<2;if(G.cmb>1)m.dataset.p='joy';cb.textContent=G.cmb+'れんぞく';wait=setTimeout(next,560);return}
+      cb.hidden=G.cmb<2;if(G.cmb>1)m.dataset.p='joy';cb.textContent=G.cmb+'れんぞく'}
+    wait=setTimeout(next,600);return;  /* 正解は自動で次へ。chiilingo の4択と同じ 0.6秒 */
   }else{
     G.cmb=0;if(cb)cb.hidden=true;if(m)m.dataset.p='miss';
     $('ch').querySelectorAll('button').forEach(e=>{if(e.dataset.c===G.x.q.choices[0])mark(e,true)});
