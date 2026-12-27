@@ -59,7 +59,7 @@ function home(){
   $('hero').className='hero'+(done?' done':'');
   $('hero').innerHTML=`<div class="stage">${scene(n,pals()-1)}</div>`+
    (done?`<h2>今日はもうOK</h2><p class="sub">${left()}</p><button class="btn p" id="jump">もう1回のぼる（最高 ${S.best}m）</button>`
-    :`<h2>${STAGE[n]}</h2><p class="sub">${S.slow?'8問':'1分'}あそぶと、竹が育ちます</p><button class="btn p" id="jump">${S.slow?'8問のぼり':'1分のぼり'}<svg class="ic"><use href="#i-next"/></svg></button>`);
+    :`<h2>${STAGE[n]}</h2><p class="sub">${S.slow?'8問':'1分'}あそぶと、笹が育ちます</p><button class="btn p" id="jump">${S.slow?'8問のぼり':'1分のぼり'}<svg class="ic"><use href="#i-next"/></svg></button>`);
   $('jump').onclick=()=>start(null);
   $('part').hidden=!winter();$('part').querySelectorAll('button').forEach(b=>{const p=+b.dataset.p,on=p===part();b.className=on?'on':'';b.setAttribute('aria-pressed',on);b.onclick=()=>{S.part=p===autoPart()?0:p;save();home()}});
   const o=(new Date().getDay()+6)%7;let c=0,h='';
